@@ -1,0 +1,18 @@
+{
+  "version": "1.0.0",
+  "description": "Default-deny Acme Global demo policy. Tool role allowlists and classifications are enforced in code.",
+  "rules": {
+    "deny_unknown_agents_tools": true,
+    "deny_role_tool_mismatch": true,
+    "deny_classification_above_clearance": true,
+    "block_direct_injection_on_sensitive_action": true,
+    "block_indirect_injection_on_write_or_export": true,
+    "block_untrusted_destinations": true,
+    "step_up_for_tool_metadata": true,
+    "step_up_for_restricted": true,
+    "monitor_medium_findings": true,
+    "max_argument_bytes": 12000,
+    "approval_ttl_seconds": 300,
+    "required_approver_role": "Security"
+  }
+}
